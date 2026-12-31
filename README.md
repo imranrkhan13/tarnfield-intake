@@ -4,7 +4,7 @@ A working proof of concept for Lyzr's Product Builder challenge. **All customer 
 
 ## Live demo
 
-https://tarnfield-underwriting-workbench.daringart65.chatgpt.site — public synthetic workbench. Browser UI and real on-device QA model execution tested on the deployed version. No actual policy or broker operations.
+https://tarnfield-intake-chi.vercel.app — public synthetic workbench. Browser UI and real on-device QA model execution tested on the deployed version. No actual policy or broker operations.
 
 ## Try it
 
