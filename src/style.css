@@ -146,3 +146,32 @@ button{box-shadow:none}
 @media(max-width:850px){.app{display:block}aside{position:relative;padding:12px 10px;background:#162b23;overflow:auto;height:auto;gap:12px}.side-section{display:flex;align-items:center}.brand{margin:0 4px 0 0;gap:7px}.brandmark{width:28px;height:28px}.brandmark .ui-icon{width:18px;height:18px}.brand strong{font-size:.88rem}.brand span{display:none}.nav-btn{font-size:.78rem;padding:7px 8px;gap:4px}.nav-btn .ui-icon{width:16px}.nav-btn.active:before{display:none}.nav-label,.side-bottom{display:none}.topbar{height:auto;min-height:48px;padding:9px 13px}.content{padding:18px 12px}.queue-summary{margin-bottom:15px}.summary-item{padding:10px;align-items:flex-start;flex-direction:column;gap:6px}.summary-item span{font-size:.73rem}.summary-item strong{font-size:1.4rem}.sheet-toolbar{flex-wrap:wrap}.sheet-toolbar .filters{width:100%;justify-content:space-between}.search-box{flex:1;min-width:120px}.search-box input{width:100%}.sheet-toolbar select{min-width:108px;max-width:150px}.queue-note{font-size:.66rem}.headline .actions{gap:6px}}
 .mobile-sample-note{display:none}
 @media(max-width:850px){.mobile-sample-note{display:inline}.queue-note{flex-wrap:wrap}}
+
+/* Collapse actual workspace navigation without losing the active case or form edits. */
+.topbar-left{display:flex;align-items:center;gap:13px;min-width:0}
+.sidebar-toggle{display:flex;align-items:center;justify-content:center;width:33px;height:33px;padding:0;flex:none;background:#fff;border:1px solid #dce3df;color:#496451;border-radius:6px}
+.sidebar-toggle:hover:not(:disabled){background:#edf4ef;box-shadow:none}
+.sidebar-toggle .ui-icon{width:19px;height:19px}
+.app.sidebar-collapsed{grid-template-columns:68px minmax(0,1fr)}
+.sidebar-collapsed aside{padding:23px 8px;align-items:center}
+.sidebar-collapsed .brand{margin:0 0 36px;justify-content:center}
+.sidebar-collapsed .brand>div:last-child,.sidebar-collapsed .nav-label,.sidebar-collapsed .nav-text,.sidebar-collapsed .nav-n,.sidebar-collapsed .workspace-note,.sidebar-collapsed .side-bottom button span{display:none}
+.sidebar-collapsed .side-section,.sidebar-collapsed aside nav,.sidebar-collapsed .side-bottom{width:100%}
+.sidebar-collapsed .nav-btn{justify-content:center;gap:0;padding:12px 0;margin-bottom:7px}
+.sidebar-collapsed .nav-btn .ui-icon{width:20px;height:20px}
+.sidebar-collapsed .side-bottom{padding:12px 0 0}
+.sidebar-collapsed .side-bottom button{width:100%;margin:0;padding:9px 0}
+.sidebar-collapsed .side-bottom button .ui-icon{width:18px;height:18px}
+.sidebar-collapsed .mobile-sample-note{display:inline}
+@media(max-width:850px){.topbar-left{gap:8px}.sidebar-toggle{width:29px;height:29px}.sidebar-toggle .ui-icon{width:16px;height:16px}.app.sidebar-collapsed{display:block}.sidebar-collapsed aside{display:none}.role select{max-width:132px}.breadcrumbs{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.queue-note{gap:6px}}
+/* A single toolbar, with the worksheet immediately below it. */
+.content:has(.compact-register){padding-top:18px}
+.compact-register .sheet-toolbar{min-height:54px;padding:8px 12px}
+.compact-register .sheet-toolbar h2{font-size:1rem}
+.register-tools{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+.register-actions{gap:6px;flex-wrap:nowrap}
+.register-actions button{padding:7px 10px;font-size:.78rem}
+.compact-register .sheet-toolbar .filters{gap:6px}
+.compact-register .sheet-table .sheet-labels th{height:38px}
+@media(max-width:1130px){.register-tools{flex:1}.register-actions button{padding:7px 8px}.compact-register .search-box input{width:145px}}
+@media(max-width:850px){.content:has(.compact-register){padding-top:12px}.compact-register .sheet-toolbar{gap:8px}.register-tools{width:100%;flex:auto;justify-content:flex-start;gap:8px}.register-tools .filters{width:100%;min-width:0}.compact-register .search-box input{width:100%}.register-actions{width:100%;justify-content:flex-end}.compact-register .sheet-toolbar h2{font-size:.94rem}}
